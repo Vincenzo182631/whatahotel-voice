@@ -5,6 +5,7 @@
  */
 
 const BASE_URL = "https://api.firecrawl.dev/v1";
+const SEARCH_URL = "https://api.firecrawl.dev/v2/search";
 
 export interface FirecrawlPage {
   url: string;
@@ -58,21 +59,26 @@ export class FirecrawlClient {
     return { url, markdown: body.data.markdown, rawHtml: body.data.rawHtml, title: body.data.metadata?.title };
   }
 
-  /** Web search (https://docs.firecrawl.dev/api-reference/endpoint/search). Supports `site:` operators. */
+  /**
+   * Web search (https://docs.firecrawl.dev/api-reference/endpoint/search). Supports `site:` operators.
+   * Uses /v2/search (v1 was retired with HTTP 410); v2 returns results under data.web.
+   */
   async search(query: string, limit = 5): Promise<FirecrawlSearchResult[]> {
-    const res = await this.fetchFn(`${BASE_URL}/search`, {
+    const res = await this.fetchFn(`${SEARCH_URL}`, {
       method: "POST",
       headers: { Authorization: `Bearer ${this.apiKey}`, "Content-Type": "application/json" },
       body: JSON.stringify({ query, limit }),
     });
+    type Hit = { url?: string; title?: string; description?: string };
     const body = (await res.json().catch(() => ({}))) as {
       success?: boolean;
       error?: string;
-      data?: Array<{ url?: string; title?: string; description?: string }>;
+      data?: Hit[] | { web?: Hit[] };
     };
-    if (!res.ok || !body.success || !body.data) {
+    const hits = Array.isArray(body.data) ? body.data : body.data?.web;
+    if (!res.ok || !body.success || !hits) {
       throw new FirecrawlError(`Firecrawl ${res.status} search "${query}": ${body.error ?? "no data returned"}`);
     }
-    return body.data.filter((r): r is FirecrawlSearchResult => typeof r.url === "string");
+    return hits.filter((r): r is FirecrawlSearchResult => typeof r.url === "string");
   }
 }
