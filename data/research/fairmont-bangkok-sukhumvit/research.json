@@ -3,9 +3,10 @@
   "status": "needs_review",
   "partial": false,
   "reasons": [
-    "search failed: Firecrawl 410 search \"\"Fairmont Bangkok Sukhumvit\" Bangkok site:fairmont.com\": /v1/search is deprecated. Use /v2/search ",
-    "search failed: Firecrawl 410 search \"Fairmont Bangkok Sukhumvit hotel Bangkok TH site:fairmont.com\": /v1/search is deprecated. Use /v2/",
-    "no candidate official site found; flag for review"
+    "https://www.fairmont.com/en/hotels/bangkok/fairmont-bangkok-sukhumvit.html: Firecrawl 410 for https://www.fairmont.com/en/hotels/bangkok/fairmont-bangkok-sukhumvit.html: /v1/scrape is deprecated. Use /v2/scrape inste",
+    "https://www.fairmont.com/en/hotels/bangkok/fairmont-bangkok-sukhumvit/rooms.html: Firecrawl 410 for https://www.fairmont.com/en/hotels/bangkok/fairmont-bangkok-sukhumvit/rooms.html: /v1/scrape is deprecated. Use /v2/scrape",
+    "https://www.fairmont.com/en/hotels/bangkok/fairmont-bangkok-sukhumvit/location-contact.html: Firecrawl 410 for https://www.fairmont.com/en/hotels/bangkok/fairmont-bangkok-sukhumvit/location-contact.html: /v1/scrape is deprecated. Use",
+    "official website could not be confirmed; flag for review"
   ],
   "identity": {
     "hotel": {
@@ -19,18 +20,23 @@
     },
     "evidence": [],
     "reasons": [
-      "search failed: Firecrawl 410 search \"\"Fairmont Bangkok Sukhumvit\" Bangkok site:fairmont.com\": /v1/search is deprecated. Use /v2/search ",
-      "search failed: Firecrawl 410 search \"Fairmont Bangkok Sukhumvit hotel Bangkok TH site:fairmont.com\": /v1/search is deprecated. Use /v2/",
-      "no candidate official site found; flag for review"
+      "https://www.fairmont.com/en/hotels/bangkok/fairmont-bangkok-sukhumvit.html: Firecrawl 410 for https://www.fairmont.com/en/hotels/bangkok/fairmont-bangkok-sukhumvit.html: /v1/scrape is deprecated. Use /v2/scrape inste",
+      "https://www.fairmont.com/en/hotels/bangkok/fairmont-bangkok-sukhumvit/rooms.html: Firecrawl 410 for https://www.fairmont.com/en/hotels/bangkok/fairmont-bangkok-sukhumvit/rooms.html: /v1/scrape is deprecated. Use /v2/scrape",
+      "https://www.fairmont.com/en/hotels/bangkok/fairmont-bangkok-sukhumvit/location-contact.html: Firecrawl 410 for https://www.fairmont.com/en/hotels/bangkok/fairmont-bangkok-sukhumvit/location-contact.html: /v1/scrape is deprecated. Use",
+      "official website could not be confirmed; flag for review"
     ],
-    "candidates": [],
-    "checked_at": "2026-12-29T16:53:51.334Z",
+    "candidates": [
+      "https://www.fairmont.com/en/hotels/bangkok/fairmont-bangkok-sukhumvit.html",
+      "https://www.fairmont.com/en/hotels/bangkok/fairmont-bangkok-sukhumvit/rooms.html",
+      "https://www.fairmont.com/en/hotels/bangkok/fairmont-bangkok-sukhumvit/location-contact.html"
+    ],
+    "checked_at": "2026-12-29T16:55:07.788Z",
     "status": "needs_review"
   },
   "pages": [],
   "inaccessible": [],
   "usage": {
-    "firecrawl_calls": 2,
+    "firecrawl_calls": 5,
     "firecrawl_searches": 2,
     "cache_hits": 0,
     "direct_fetches": 0,
@@ -44,5 +50,5 @@
     "maxRetries": 3,
     "maxChars": 150000
   },
-  "researched_at": "2026-12-29T16:53:55.383Z"
+  "researched_at": "2026-12-29T16:55:25.397Z"
 }

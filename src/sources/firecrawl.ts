@@ -4,8 +4,9 @@
  * pulling official hotel sites into markdown for research.
  */
 
-const BASE_URL = "https://api.firecrawl.dev/v1";
-const SEARCH_URL = "https://api.firecrawl.dev/v2/search";
+// v1 was retired (HTTP 410); v2 keeps the same scrape response shape (data.markdown / rawHtml / metadata).
+const BASE_URL = "https://api.firecrawl.dev/v2";
+const SEARCH_URL = `${BASE_URL}/search`;
 
 export interface FirecrawlPage {
   url: string;
