@@ -12,4 +12,5 @@ IHG CREDIT (incl. Six Senses / IHG Destined): the closing's credit amount must c
 ACCOR CREDIT: the closing's credit amount must come from the hotel's own WhataHotel perks table; any different figure from an Accor/MGallery chain page does not apply. Don't edit offers.json.
 ONE&ONLY CREDIT: the closing's credit amount must come from the hotel's own WhataHotel perks table; any different figure from a One&Only/Kerzner chain page does not apply. Don't edit offers.json.
 RELAIS CREDIT: the closing's credit amount must come from the hotel's own WhataHotel perks table; any different figure from a Relais & Châteaux page or another WhataHotel program page does not apply. Don't edit offers.json.
+ANY CHAIN CREDIT (Jumeirah, Pan Pacific, Fairmont/Accor, independents and any other): the closing's credit amount must come from the hotel's own WhataHotel perks table; any different figure from a chain or program page does not apply. Don't edit offers.json.
 Final report: one line "SLUG: PASS/FAIL (n fixes)", then short reviewer notes (WhataHotel claims the official site contradicts, held-out facts).
