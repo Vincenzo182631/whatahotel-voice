@@ -1,0 +1,336 @@
+{
+  "hotel_slug": "the-lowline-hotel",
+  "hotel_name": "The Lowline Hotel",
+  "checked_at": "2026-12-30T01:19:35.204Z",
+  "script_version": null,
+  "decision": {
+    "eligible": true,
+    "blockers": [],
+    "counts": {
+      "supported": 16,
+      "contradicted": 0,
+      "unverified": 0,
+      "exempt": 1,
+      "total": 17
+    }
+  },
+  "applied": true,
+  "evidence": [
+    {
+      "id": "d1",
+      "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel",
+      "tier": "official",
+      "chars": 5443
+    },
+    {
+      "id": "d2",
+      "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel/rooms/",
+      "tier": "official",
+      "chars": 4416
+    },
+    {
+      "id": "d3",
+      "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel/dining/",
+      "tier": "official",
+      "chars": 2952
+    },
+    {
+      "id": "d4",
+      "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel/parking-and-transportation/",
+      "tier": "official",
+      "chars": 1126
+    },
+    {
+      "id": "d5",
+      "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel/hotel-info/",
+      "tier": "official",
+      "chars": 750
+    }
+  ],
+  "skipped": [
+    {
+      "url": "cntraveler.com",
+      "reason": "no Condé Nast Traveler hotel page found for this name"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "f-1",
+      "text": "The Lowline is a boutique hotel on King Street.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d1",
+          "quote": "At this boutique King Street hotel",
+          "note": "",
+          "confirmed": false,
+          "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "f-2",
+      "text": "The hotel is part of the JdV by Hyatt brand.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d1",
+          "quote": "As part of the JdV by Hyatt brand",
+          "note": "",
+          "confirmed": false,
+          "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "f-3",
+      "text": "Rooms have warm wood flooring, brass accents and rich navy tones.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d2",
+          "quote": "Enjoy warm wood flooring, brass accents and rich navy tones for a calm retreat.",
+          "note": "",
+          "confirmed": false,
+          "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel/rooms/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "f-4",
+      "text": "The hotel also offers two-bedroom suites.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d2",
+          "quote": "For added space, we also offer two-bedroom suites.",
+          "note": "",
+          "confirmed": false,
+          "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel/rooms/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "f-5",
+      "text": "The 1 King Junior Suite is on the top floor, with a king bed and a generous living area.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d2",
+          "quote": "Located on the top floor, this 423-square-foot suite offers a king bed and a generous living area",
+          "note": "",
+          "confirmed": false,
+          "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel/rooms/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "f-6",
+      "text": "Every stay includes a dedicated area for working or lounging.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d2",
+          "quote": "Every stay includes plush bedding, a dedicated area for working or lounging",
+          "note": "",
+          "confirmed": false,
+          "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel/rooms/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "f-7",
+      "text": "The Long Game has a humidor with cigars for purchase and a cigar smoking patio.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d3",
+          "quote": "It also features a humidor with cigars available for purchase, complete with a cigar smoking patio.",
+          "note": "",
+          "confirmed": false,
+          "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel/dining/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "f-8",
+      "text": "Leeward has an outdoor area for fireside cocktails, casual dining or catching the game.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d3",
+          "quote": "Settle into the outdoor oasis for fireside cocktails, casual dining or catching the game",
+          "note": "",
+          "confirmed": false,
+          "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel/dining/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "f-9",
+      "text": "Lowline Spirited Coffee & Provisions is part cafe, part market, with local Charleston provisions.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d3",
+          "quote": "Part café, part market, Lowline Spirited Coffee & Provisions is where mornings start and nights keep going. Find thoughtfully sourced coffee, local Charleston provisions",
+          "note": "",
+          "confirmed": false,
+          "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel/dining/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "h-1",
+      "text": "Rooms and suites are inspired by coastal trade winds and maritime roots.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d2",
+          "quote": "inspired by coastal trade winds and maritime roots",
+          "note": "",
+          "confirmed": false,
+          "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel/rooms/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "h-2",
+      "text": "The hotel has an indoor pool.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d1",
+          "quote": "set aside time to refresh in our indoor pool",
+          "note": "",
+          "confirmed": false,
+          "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "h-3",
+      "text": "The Long Game at Leeward has a golf simulator and large-screen TVs, with Leeward's food and cocktails.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d3",
+          "quote": "With a golf simulator, large-screen TVs and full access to Leeward’s food and cocktails, The Long Game at Leeward",
+          "note": "",
+          "confirmed": false,
+          "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel/dining/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "h-4",
+      "text": "The hotel is in the historic district of downtown Charleston, South Carolina.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d1",
+          "quote": "Set in the historic district of downtown Charleston, South Carolina",
+          "note": "",
+          "confirmed": false,
+          "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "h-5",
+      "text": "The Family Junior Suite has a wet bar and dining area.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d2",
+          "quote": "This suite boasts a sleek wet bar and dining area",
+          "note": "",
+          "confirmed": false,
+          "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel/rooms/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "c-1",
+      "text": "The rooftop is reserved exclusively for private events.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d3",
+          "quote": "Take in views of downtown Charleston from our rooftop, now reserved exclusively for private events.",
+          "note": "",
+          "confirmed": false,
+          "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel/dining/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "c-2",
+      "text": "Self-parking is in the public garage next to the hotel, owned and operated by the city of Charleston.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d4",
+          "quote": "Self-parking is available at the public garage adjacent to the hotel. The parking garage is owned and operated by the city of Charleston.",
+          "note": "",
+          "confirmed": false,
+          "url": "https://www.hyatt.com/jdv-by-hyatt/en-US/chszh-the-lowline-hotel/parking-and-transportation/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "c-3",
+      "text": "WhataHotel notes the urban setting may bring ambient city noise, less ideal for guests seeking a quiet retreat.",
+      "status": "exempt",
+      "findings": []
+    }
+  ]
+}
