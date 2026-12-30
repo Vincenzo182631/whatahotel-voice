@@ -1,0 +1,94 @@
+{
+  "slug": "hotel-eleo-at-the-university-of-florida",
+  "status": "awaiting_extraction",
+  "partial": false,
+  "reasons": [
+    "some pages were inaccessible; missing information is not proof an amenity does not exist"
+  ],
+  "identity": {
+    "hotel": {
+      "name": "Hotel ELEO at the University of Florida",
+      "city": "Gainesville",
+      "country": "US"
+    },
+    "affiliation": {
+      "kind": "independent"
+    },
+    "evidence": [
+      "100% of the hotel name appears on the page",
+      "location matches (Gainesville, US)"
+    ],
+    "reasons": [],
+    "candidates": [
+      "https://www.hoteleleo.com/"
+    ],
+    "checked_at": "2026-12-30T01:15:51.900Z",
+    "status": "confirmed",
+    "official_url": "https://www.hoteleleo.com/",
+    "base_url": "https://www.hoteleleo.com/",
+    "host": "hoteleleo.com",
+    "checks": {
+      "name_coverage": 1,
+      "location_match": true
+    }
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "url": "https://www.hoteleleo.com/",
+      "tier": "official",
+      "fetched_at": "2026-12-30T01:15:56.364Z",
+      "source": "firecrawl"
+    },
+    {
+      "id": "p2",
+      "url": "https://www.hoteleleo.com/accommodations/",
+      "tier": "official",
+      "fetched_at": "2026-12-30T01:16:05.544Z",
+      "source": "firecrawl"
+    },
+    {
+      "id": "p3",
+      "url": "https://www.hoteleleo.com/things-to-do/",
+      "tier": "official",
+      "fetched_at": "2026-12-30T01:16:09.403Z",
+      "source": "firecrawl"
+    },
+    {
+      "id": "p4",
+      "url": "https://www.hoteleleo.com/specials/",
+      "tier": "official",
+      "fetched_at": "2026-12-30T01:16:12.402Z",
+      "source": "firecrawl"
+    },
+    {
+      "id": "p5",
+      "url": "https://www.hoteleleo.com/covey-kitchen-cocktails/",
+      "tier": "official",
+      "fetched_at": "2026-12-30T01:16:16.386Z",
+      "source": "firecrawl"
+    }
+  ],
+  "inaccessible": [
+    {
+      "url": "cntraveler.com",
+      "reason": "no Condé Nast Traveler hotel page found"
+    }
+  ],
+  "usage": {
+    "firecrawl_calls": 8,
+    "firecrawl_searches": 1,
+    "cache_hits": 0,
+    "direct_fetches": 0,
+    "pages": 5,
+    "chars": 17294,
+    "est_claude_tokens": 4324
+  },
+  "limits": {
+    "maxPages": 12,
+    "maxFirecrawlCalls": 16,
+    "maxRetries": 3,
+    "maxChars": 150000
+  },
+  "researched_at": "2026-12-30T01:16:24.570Z"
+}

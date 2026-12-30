@@ -1,0 +1,105 @@
+{
+  "slug": "the-westin-turtle-bay-resort-spa",
+  "status": "awaiting_extraction",
+  "partial": false,
+  "reasons": [
+    "some pages were inaccessible; missing information is not proof an amenity does not exist"
+  ],
+  "identity": {
+    "hotel": {
+      "name": "The Westin Turtle Bay Resort & Spa",
+      "city": "Mauritius",
+      "country": "MU"
+    },
+    "affiliation": {
+      "kind": "chain",
+      "chain": "marriott"
+    },
+    "evidence": [
+      "redirected from http://westinturtlebaymauritius.com/en/Crafted_By_Westin",
+      "page is on Marriott's own site (marriott.com)",
+      "100% of the hotel name appears on the page",
+      "location matches (Mauritius, MU)"
+    ],
+    "reasons": [],
+    "candidates": [
+      "http://mauritius-westin.marriottcn.cn/en",
+      "http://westinturtlebaymauritius.com/en/Crafted_By_Westin"
+    ],
+    "checked_at": "2026-12-30T01:08:37.765Z",
+    "status": "confirmed",
+    "official_url": "https://www.marriott.com/en-us/hotels/mrutb-the-westin-turtle-bay-resort-and-spa-mauritius/overview/?EM=DNM_WESTINTURTLEBAYMAURITIUS.COM",
+    "base_url": "https://www.marriott.com/en-us/hotels/mrutb-the-westin-turtle-bay-resort-and-spa-mauritius/",
+    "host": "marriott.com",
+    "checks": {
+      "name_coverage": 1,
+      "location_match": true
+    }
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "url": "https://www.marriott.com/en-us/hotels/mrutb-the-westin-turtle-bay-resort-and-spa-mauritius/overview/?EM=DNM_WESTINTURTLEBAYMAURITIUS.COM",
+      "tier": "official",
+      "fetched_at": "2026-12-30T01:08:52.183Z",
+      "source": "cache"
+    },
+    {
+      "id": "p2",
+      "url": "https://www.marriott.com/en-us/hotels/mrutb-the-westin-turtle-bay-resort-and-spa-mauritius/rooms/",
+      "tier": "official",
+      "fetched_at": "2026-12-30T01:08:56.446Z",
+      "source": "firecrawl"
+    },
+    {
+      "id": "p3",
+      "url": "https://www.marriott.com/en-us/hotels/mrutb-the-westin-turtle-bay-resort-and-spa-mauritius/dining/",
+      "tier": "official",
+      "fetched_at": "2026-12-30T01:09:00.136Z",
+      "source": "firecrawl"
+    },
+    {
+      "id": "p4",
+      "url": "https://www.marriott.com/en-us/hotels/mrutb-the-westin-turtle-bay-resort-and-spa-mauritius/overview/",
+      "tier": "official",
+      "fetched_at": "2026-12-30T01:09:00.937Z",
+      "source": "firecrawl"
+    },
+    {
+      "id": "p5",
+      "url": "https://www.marriott.com/en-us/hotels/mrutb-the-westin-turtle-bay-resort-and-spa-mauritius/experiences/",
+      "tier": "official",
+      "fetched_at": "2026-12-30T01:09:08.775Z",
+      "source": "firecrawl"
+    },
+    {
+      "id": "p6",
+      "url": "https://www.marriott.com/en-us/hotels/mrutb-the-westin-turtle-bay-resort-and-spa-mauritius/experiences/holidays/",
+      "tier": "official",
+      "fetched_at": "2026-12-30T01:09:09.143Z",
+      "source": "firecrawl"
+    }
+  ],
+  "inaccessible": [
+    {
+      "url": "cntraveler.com",
+      "reason": "no Condé Nast Traveler hotel page found"
+    }
+  ],
+  "usage": {
+    "firecrawl_calls": 9,
+    "firecrawl_searches": 2,
+    "cache_hits": 2,
+    "direct_fetches": 0,
+    "pages": 6,
+    "chars": 67397,
+    "est_claude_tokens": 16849
+  },
+  "limits": {
+    "maxPages": 12,
+    "maxFirecrawlCalls": 16,
+    "maxRetries": 3,
+    "maxChars": 150000
+  },
+  "researched_at": "2026-12-30T01:09:17.245Z"
+}

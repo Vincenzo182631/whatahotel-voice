@@ -1,0 +1,365 @@
+{
+  "hotel_slug": "park-hyatt-phu-quoc",
+  "hotel_name": "Park Hyatt Phu Quoc",
+  "checked_at": "2026-12-30T01:15:23.137Z",
+  "script_version": null,
+  "decision": {
+    "eligible": true,
+    "blockers": [],
+    "counts": {
+      "supported": 15,
+      "contradicted": 0,
+      "unverified": 0,
+      "exempt": 2,
+      "total": 17
+    }
+  },
+  "applied": true,
+  "evidence": [
+    {
+      "id": "d1",
+      "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc",
+      "tier": "official",
+      "chars": 4547
+    },
+    {
+      "id": "d2",
+      "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc/rooms/",
+      "tier": "official",
+      "chars": 7295
+    },
+    {
+      "id": "d3",
+      "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc/dining/",
+      "tier": "official",
+      "chars": 2715
+    },
+    {
+      "id": "d4",
+      "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc/parking-and-transportation/",
+      "tier": "official",
+      "chars": 405
+    },
+    {
+      "id": "d5",
+      "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc/hotel-info/",
+      "tier": "official",
+      "chars": 715
+    }
+  ],
+  "skipped": [
+    {
+      "url": "cntraveler.com",
+      "reason": "no Condé Nast Traveler hotel page found for this name"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "f-1",
+      "text": "The resort is set along 1.7 kilometers of golden shoreline on the island's southwest coast.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d1",
+          "quote": "Set along 1.7 kilometers of golden shoreline on the island's southwest coast",
+          "note": "stated",
+          "confirmed": true,
+          "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "f-2",
+      "text": "The resort is inspired by the rhythm of a contemporary Vietnamese village.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d1",
+          "quote": "a refined seaside residence inspired by the rhythm of a contemporary Vietnamese village",
+          "note": "stated",
+          "confirmed": true,
+          "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "f-3",
+      "text": "Garden-view king rooms have a deep soaking bathtub, separate shower and lounge area.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d2",
+          "quote": "This 80 square meter king room opens to garden views through floor to ceiling windows",
+          "note": "garden-view king room",
+          "confirmed": true,
+          "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc/rooms/",
+          "tier": "official",
+          "quote_verified": true
+        },
+        {
+          "verdict": "supported",
+          "doc_id": "d2",
+          "quote": "A deep soaking bathtub, separate shower and lounge area support an easy rhythm of rest after days by the sea.",
+          "note": "bath features",
+          "confirmed": true,
+          "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc/rooms/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "f-4",
+      "text": "One-bedroom pool villas feature Vietnamese motifs and Hoang Tho ceramics.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d2",
+          "quote": "Garden views, a private pool and generous indoor and outdoor space define this 280 square meter one bedroom pool villa. Vietnamese motifs and Hoang Tho ceramics add a thoughtful sense of place",
+          "note": "one-bedroom pool villa",
+          "confirmed": true,
+          "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc/rooms/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "f-5",
+      "text": "The Sunset Suite is a beachfront suite with a separate living room and uninterrupted ocean views.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d2",
+          "quote": "this 165 square meter beachfront suite features a king bedroom, separate living room and uninterrupted ocean views",
+          "note": "Sunset Suite",
+          "confirmed": true,
+          "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc/rooms/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "f-6",
+      "text": "The eight-bedroom The Manor is a private beachfront residence with two private pools, a private cinema, a spa and a fitness area.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d2",
+          "quote": "The eight bedroom The Manor is a private beachfront residence. Spanning 16,000 square meters, it offers two private pools, a private cinema, meeting room, spa, fitness area",
+          "note": "stated",
+          "confirmed": true,
+          "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc/rooms/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "f-7",
+      "text": "At Fisherman's, set above the water, guests select seafood from the live tank.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d3",
+          "quote": "Set above the water, Fisherman's is a refined Vietnamese seafood experience rooted in Phu Quoc's coastal traditions. Guests select from the live tank",
+          "note": "stated",
+          "confirmed": true,
+          "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc/dining/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "f-8",
+      "text": "The resort's amenities include Camp Hyatt.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d1",
+          "quote": "- Camp Hyatt",
+          "note": "amenity list",
+          "confirmed": true,
+          "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "f-9",
+      "text": "Phu Quoc International Airport (PQC) is 15 kilometers away.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d4",
+          "quote": "Phu Quoc International Airport (PQC)15 kilometers",
+          "note": "stated",
+          "confirmed": true,
+          "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc/parking-and-transportation/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "h-1",
+      "text": "Private pool villas across the beachfront, lakeside and hillside have private pools and views of the ocean, lake or hills.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d1",
+          "quote": "Across the beachfront, lakeside and hillside, 54 private pool villas offer generous indoor and outdoor living, private pools and views of the ocean, lake or surrounding hills.",
+          "note": "stated",
+          "confirmed": true,
+          "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "h-2",
+      "text": "The resort spans 65 hectares surrounded by golden shoreline, lotus lakes and rice fields.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d1",
+          "quote": "Set across 65 hectares on the island's southwest coast, the resort is surrounded by golden shoreline, lotus lakes and rice fields.",
+          "note": "stated",
+          "confirmed": true,
+          "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "h-3",
+      "text": "The Courtyard, inspired by a Vietnamese village center, brings together dining venues, infinity pools, gardens and gathering spaces.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d3",
+          "quote": "Inspired by the communal spirit of a traditional Vietnamese village center, the Courtyard brings together dining venues, infinity pools, gardens and gathering spaces",
+          "note": "stated",
+          "confirmed": true,
+          "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc/dining/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "h-4",
+      "text": "Experiences include a harvesting experience, cast-net fishing, beach activities and water sports, and living lotus painting.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d1",
+          "quote": "### HARVESTING EXPERIENCE",
+          "note": "listed",
+          "confirmed": true,
+          "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc",
+          "tier": "official",
+          "quote_verified": true
+        },
+        {
+          "verdict": "supported",
+          "doc_id": "d1",
+          "quote": "### THE ART OF CAST-NET FISHING",
+          "note": "listed",
+          "confirmed": true,
+          "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc",
+          "tier": "official",
+          "quote_verified": true
+        },
+        {
+          "verdict": "supported",
+          "doc_id": "d1",
+          "quote": "### BEACH ACTIVITIES & WATER SPORTS",
+          "note": "listed",
+          "confirmed": true,
+          "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc",
+          "tier": "official",
+          "quote_verified": true
+        },
+        {
+          "verdict": "supported",
+          "doc_id": "d1",
+          "quote": "### LIVING LOTUS PAINTING",
+          "note": "listed",
+          "confirmed": true,
+          "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "h-5",
+      "text": "A beachfront king room type has direct access to a shared hanging pool.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d2",
+          "quote": "With 150 square meters of space and direct access to a shared hanging pool, this beachfront king room is designed for quiet days by the water.",
+          "note": "stated",
+          "confirmed": true,
+          "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc/rooms/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "c-1",
+      "text": "Phu Quoc International Airport is 15 kilometers from the resort.",
+      "findings": [
+        {
+          "verdict": "supported",
+          "doc_id": "d4",
+          "quote": "Phu Quoc International Airport (PQC)15 kilometers",
+          "note": "stated",
+          "confirmed": true,
+          "url": "https://www.hyatt.com/park-hyatt/en-US/pqcph-park-hyatt-phu-quoc/parking-and-transportation/",
+          "tier": "official",
+          "quote_verified": true
+        }
+      ],
+      "status": "supported"
+    },
+    {
+      "claim_id": "c-2",
+      "text": "WhataHotel notes a secluded resort location that limits spontaneous access to Phu Quoc town.",
+      "status": "exempt",
+      "findings": []
+    },
+    {
+      "claim_id": "c-3",
+      "text": "WhataHotel notes premium luxury pricing reflecting the high-end positioning.",
+      "status": "exempt",
+      "findings": []
+    }
+  ]
+}
